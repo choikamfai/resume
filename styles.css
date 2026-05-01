@@ -1,0 +1,149 @@
+:root {
+  --bg: #f7f8fc;
+  --card: #ffffff;
+  --text: #1f2937;
+  --muted: #4b5563;
+  --line: #e5e7eb;
+  --accent: #2563eb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+    "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  color: var(--text);
+  background: linear-gradient(180deg, #f8fafc 0%, var(--bg) 100%);
+  line-height: 1.7;
+}
+
+.resume {
+  max-width: 880px;
+  margin: 2rem auto;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 2rem;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+}
+
+.switcher {
+  display: inline-flex;
+  background: #eef2ff;
+  border: 1px solid #c7d2fe;
+  border-radius: 10px;
+  padding: 0.25rem;
+  gap: 0.25rem;
+}
+
+.switch-btn {
+  border: 0;
+  background: transparent;
+  color: #334155;
+  font-size: 0.92rem;
+  font-weight: 600;
+  padding: 0.45rem 0.8rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.switch-btn.is-active {
+  background: #2563eb;
+  color: #fff;
+}
+
+.version {
+  display: none;
+}
+
+.version.is-active {
+  display: block;
+}
+
+.hero {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 1rem;
+  margin-top: 1rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.role {
+  margin: 0.4rem 0 0.8rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.contact a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+section {
+  margin-top: 1.6rem;
+}
+
+h2 {
+  margin: 0 0 0.6rem;
+  font-size: 1.2rem;
+  border-left: 4px solid var(--accent);
+  padding-left: 0.6rem;
+}
+
+h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+ul {
+  margin: 0.5rem 0 0;
+  padding-left: 1.2rem;
+}
+
+.card {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 1rem;
+  margin-top: 0.9rem;
+  background: #fcfdff;
+}
+
+.card-title {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+
+.card-title span,
+.stack {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 640px) {
+  .resume {
+    margin: 0;
+    border-radius: 0;
+    border-left: 0;
+    border-right: 0;
+    padding: 1.2rem;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+}
